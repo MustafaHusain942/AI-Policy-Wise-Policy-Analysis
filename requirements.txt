@@ -1,0 +1,8 @@
+streamlit
+PyMuPDF
+transformers
+torch
+pyttsx3
+sentence-transformers
+python-sqlite3
+tqdm
